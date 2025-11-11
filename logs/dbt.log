@@ -1,0 +1,308 @@
+[0m14:14:21.940354 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B13FFF6A80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B1400FF020>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B140653E60>]}
+
+
+============================== 14:14:21.940354 | 387cec42-97ba-411b-84c2-087d5a1d209b ==============================
+[0m14:14:21.940354 [info ] [MainThread]: Running with dbt=1.10.13
+[0m14:14:21.956035 [debug] [MainThread]: running dbt with arguments {'invocation_command': 'dbt debug', 'no_print': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'write_json': 'True', 'warn_error': 'None', 'indirect_selection': 'eager', 'partial_parse': 'True', 'log_path': 'D:\\Cloud\\dbtcore\\mkmall\\logs', 'send_anonymous_usage_stats': 'True', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'fail_fast': 'False', 'use_experimental_parser': 'False', 'version_check': 'True', 'introspect': 'True', 'quiet': 'False', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'profiles_dir': 'C:\\Users\\MKT\\.dbt', 'use_colors': 'True', 'printer_width': '80', 'target_path': 'None'}
+[0m14:14:21.975820 [info ] [MainThread]: dbt version: 1.10.13
+[0m14:14:21.975820 [info ] [MainThread]: python version: 3.12.0
+[0m14:14:21.975820 [info ] [MainThread]: python path: C:\ProgramData\miniconda3\envs\env-dbt\python.exe
+[0m14:14:21.975820 [info ] [MainThread]: os info: Windows-11-10.0.26100-SP0
+[0m14:14:23.512313 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m14:14:23.513307 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m14:14:23.513307 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m14:14:23.596549 [info ] [MainThread]: Using profiles dir at C:\Users\MKT\.dbt
+[0m14:14:23.597540 [info ] [MainThread]: Using profiles.yml file at C:\Users\MKT\.dbt\profiles.yml
+[0m14:14:23.597540 [info ] [MainThread]: Using dbt_project.yml file at D:\Cloud\dbtcore\mkmall\dbt_project.yml
+[0m14:14:23.599159 [info ] [MainThread]: adapter type: snowflake
+[0m14:14:23.600189 [info ] [MainThread]: adapter version: 1.10.3
+[0m14:14:23.727283 [info ] [MainThread]: Configuration:
+[0m14:14:23.728280 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m14:14:23.729283 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m14:14:23.729283 [info ] [MainThread]: Required dependencies:
+[0m14:14:23.730296 [debug] [MainThread]: Executing "git --help"
+[0m14:14:23.785276 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m14:14:23.786291 [debug] [MainThread]: STDERR: "b''"
+[0m14:14:23.787280 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m14:14:23.788279 [info ] [MainThread]: Connection:
+[0m14:14:23.788279 [info ] [MainThread]:   account: IPB82815
+[0m14:14:23.789297 [info ] [MainThread]:   user: Sachin
+[0m14:14:23.790274 [info ] [MainThread]:   database: Analytics
+[0m14:14:23.791277 [info ] [MainThread]:   warehouse: transform_wh
+[0m14:14:23.792276 [info ] [MainThread]:   role: AnalyticsEngineer
+[0m14:14:23.793271 [info ] [MainThread]:   schema: dbt_Murali
+[0m14:14:23.794275 [info ] [MainThread]:   authenticator: None
+[0m14:14:23.795279 [info ] [MainThread]:   oauth_client_id: None
+[0m14:14:23.796274 [info ] [MainThread]:   query_tag: None
+[0m14:14:23.796274 [info ] [MainThread]:   client_session_keep_alive: False
+[0m14:14:23.797272 [info ] [MainThread]:   host: None
+[0m14:14:23.798273 [info ] [MainThread]:   port: None
+[0m14:14:23.798273 [info ] [MainThread]:   proxy_host: None
+[0m14:14:23.799270 [info ] [MainThread]:   proxy_port: None
+[0m14:14:23.800274 [info ] [MainThread]:   protocol: None
+[0m14:14:23.800274 [info ] [MainThread]:   connect_retries: 1
+[0m14:14:23.801277 [info ] [MainThread]:   connect_timeout: None
+[0m14:14:23.802285 [info ] [MainThread]:   retry_on_database_errors: False
+[0m14:14:23.802285 [info ] [MainThread]:   retry_all: False
+[0m14:14:23.803283 [info ] [MainThread]:   insecure_mode: False
+[0m14:14:23.804280 [info ] [MainThread]:   reuse_connections: True
+[0m14:14:23.804280 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m14:14:23.805272 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m14:14:23.806275 [info ] [MainThread]: Registered adapter: snowflake=1.10.3
+[0m14:14:24.285544 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m14:14:24.415836 [debug] [MainThread]: Using snowflake connection "debug"
+[0m14:14:24.416835 [debug] [MainThread]: On debug: select 1 as id
+[0m14:14:24.416835 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m14:14:26.825956 [debug] [MainThread]: SQL status: SUCCESS 1 in 2.412 seconds
+[0m14:14:26.825956 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m14:14:26.825956 [info ] [MainThread]: [32mAll checks passed![0m
+[0m14:14:26.833923 [debug] [MainThread]: Command `dbt debug` succeeded at 14:14:26.833923 after 5.03 seconds
+[0m14:14:26.833923 [debug] [MainThread]: Connection 'debug' was left open.
+[0m14:14:26.833923 [debug] [MainThread]: On debug: Close
+[0m14:14:27.679871 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B15944BB00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B15A894740>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B13FCAE8A0>]}
+[0m14:14:27.680869 [debug] [MainThread]: Flushing usage events
+[0m14:14:28.809081 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:14:36.261212 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000255945B51F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000255910BECF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000255945EAF00>]}
+
+
+============================== 14:14:36.265220 | 251ae92f-100c-4dc5-a772-02763f492fe9 ==============================
+[0m14:14:36.265220 [info ] [MainThread]: Running with dbt=1.10.13
+[0m14:14:36.266205 [debug] [MainThread]: running dbt with arguments {'use_colors': 'True', 'no_print': 'None', 'profiles_dir': 'C:\\Users\\MKT\\.dbt', 'target_path': 'None', 'printer_width': '80', 'warn_error': 'None', 'log_path': 'D:\\Cloud\\dbtcore\\mkmall\\logs', 'partial_parse': 'True', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True', 'fail_fast': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'version_check': 'True', 'use_experimental_parser': 'False', 'introspect': 'True', 'quiet': 'False', 'empty': 'False', 'log_cache_events': 'False', 'debug': 'False', 'log_format': 'default', 'invocation_command': 'dbt compile', 'cache_selected_only': 'False', 'write_json': 'True'}
+[0m14:14:36.989239 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m14:14:36.990241 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m14:14:36.990241 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m14:14:37.379829 [info ] [MainThread]: Initializing dbt-loom=0.9.0
+[0m14:14:37.381831 [info ] [MainThread]: dbt-loom: Config file `dbt_loom.config.yml` does not exist
+[0m14:14:37.382821 [info ] [MainThread]: dbt-loom: Patching ref protection methods to support dbt-loom dependencies.
+[0m14:14:37.383821 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '251ae92f-100c-4dc5-a772-02763f492fe9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000255AEFCE8D0>]}
+[0m14:14:37.460395 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '251ae92f-100c-4dc5-a772-02763f492fe9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000255AF18B470>]}
+[0m14:14:37.461385 [info ] [MainThread]: Registered adapter: snowflake=1.10.3
+[0m14:14:37.842088 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m14:14:37.844102 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m14:14:37.844102 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '251ae92f-100c-4dc5-a772-02763f492fe9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025594E47CE0>]}
+[0m14:14:39.488360 [info ] [MainThread]: dbt-loom: Injecting nodes
+[0m14:14:39.596548 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '251ae92f-100c-4dc5-a772-02763f492fe9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000255AF5A57F0>]}
+[0m14:14:39.690103 [debug] [MainThread]: Wrote artifact WritableManifest to D:\Cloud\dbtcore\mkmall\target\manifest.json
+[0m14:14:39.693436 [debug] [MainThread]: Wrote artifact SemanticManifest to D:\Cloud\dbtcore\mkmall\target\semantic_manifest.json
+[0m14:14:39.715940 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '251ae92f-100c-4dc5-a772-02763f492fe9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000255AF752840>]}
+[0m14:14:39.716950 [info ] [MainThread]: Found 2 models, 4 data tests, 494 macros
+[0m14:14:39.716950 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '251ae92f-100c-4dc5-a772-02763f492fe9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000255AF5B73B0>]}
+[0m14:14:39.719967 [info ] [MainThread]: 
+[0m14:14:39.720952 [info ] [MainThread]: Concurrency: 3 threads (target='dev')
+[0m14:14:39.721959 [info ] [MainThread]: 
+[0m14:14:39.722960 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m14:14:39.728948 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_Analytics_dbt_Murali'
+[0m14:14:39.818576 [debug] [ThreadPool]: Using snowflake connection "list_Analytics_dbt_Murali"
+[0m14:14:39.819578 [debug] [ThreadPool]: On list_Analytics_dbt_Murali: show objects in Analytics.dbt_Murali
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "mkmall", "target_name": "dev", "connection_name": "list_Analytics_dbt_Murali"} */;
+[0m14:14:39.819578 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m14:14:41.803227 [debug] [ThreadPool]: Snowflake adapter: Snowflake query id: 01c050ec-0106-f52d-0015-09eb0008c05a
+[0m14:14:41.804226 [debug] [ThreadPool]: Snowflake adapter: Snowflake error: 002043 (02000): SQL compilation error:
+Object does not exist, or operation cannot be performed.
+[0m14:14:41.805227 [debug] [ThreadPool]: Snowflake adapter: Error running SQL: macro list_relations_without_caching
+[0m14:14:41.805227 [debug] [ThreadPool]: Snowflake adapter: Rolling back transaction.
+[0m14:14:41.806226 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '251ae92f-100c-4dc5-a772-02763f492fe9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000255AF740E60>]}
+[0m14:14:41.814229 [debug] [Thread-1 (]: Began running node model.mkmall.my_first_dbt_model
+[0m14:14:41.815236 [debug] [Thread-1 (]: Acquiring new snowflake connection 'model.mkmall.my_first_dbt_model'
+[0m14:14:41.816243 [debug] [Thread-1 (]: Began compiling node model.mkmall.my_first_dbt_model
+[0m14:14:41.827245 [debug] [Thread-1 (]: Writing injected SQL for node "model.mkmall.my_first_dbt_model"
+[0m14:14:41.829654 [debug] [Thread-1 (]: Began executing node model.mkmall.my_first_dbt_model
+[0m14:14:41.830661 [debug] [Thread-1 (]: Finished running node model.mkmall.my_first_dbt_model
+[0m14:14:41.832382 [debug] [Thread-3 (]: Began running node model.mkmall.my_second_dbt_model
+[0m14:14:41.833399 [debug] [Thread-2 (]: Began running node test.mkmall.not_null_my_first_dbt_model_id.5fb22c2710
+[0m14:14:41.833399 [debug] [Thread-1 (]: Began running node test.mkmall.unique_my_first_dbt_model_id.16e066b321
+[0m14:14:41.834410 [debug] [Thread-3 (]: Acquiring new snowflake connection 'model.mkmall.my_second_dbt_model'
+[0m14:14:41.835408 [debug] [Thread-2 (]: Acquiring new snowflake connection 'test.mkmall.not_null_my_first_dbt_model_id.5fb22c2710'
+[0m14:14:41.836434 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.mkmall.my_first_dbt_model, now test.mkmall.unique_my_first_dbt_model_id.16e066b321)
+[0m14:14:41.837436 [debug] [Thread-3 (]: Began compiling node model.mkmall.my_second_dbt_model
+[0m14:14:41.838436 [debug] [Thread-2 (]: Began compiling node test.mkmall.not_null_my_first_dbt_model_id.5fb22c2710
+[0m14:14:41.839435 [debug] [Thread-1 (]: Began compiling node test.mkmall.unique_my_first_dbt_model_id.16e066b321
+[0m14:14:41.842436 [debug] [Thread-3 (]: Writing injected SQL for node "model.mkmall.my_second_dbt_model"
+[0m14:14:41.857989 [debug] [Thread-2 (]: Writing injected SQL for node "test.mkmall.not_null_my_first_dbt_model_id.5fb22c2710"
+[0m14:14:41.866989 [debug] [Thread-1 (]: Writing injected SQL for node "test.mkmall.unique_my_first_dbt_model_id.16e066b321"
+[0m14:14:41.868990 [debug] [Thread-3 (]: Began executing node model.mkmall.my_second_dbt_model
+[0m14:14:41.869988 [debug] [Thread-3 (]: Finished running node model.mkmall.my_second_dbt_model
+[0m14:14:41.870970 [debug] [Thread-1 (]: Began executing node test.mkmall.unique_my_first_dbt_model_id.16e066b321
+[0m14:14:41.870970 [debug] [Thread-2 (]: Began executing node test.mkmall.not_null_my_first_dbt_model_id.5fb22c2710
+[0m14:14:41.872365 [debug] [Thread-1 (]: Finished running node test.mkmall.unique_my_first_dbt_model_id.16e066b321
+[0m14:14:41.873224 [debug] [Thread-3 (]: Began running node test.mkmall.not_null_my_second_dbt_model_id.151b76d778
+[0m14:14:41.874232 [debug] [Thread-2 (]: Finished running node test.mkmall.not_null_my_first_dbt_model_id.5fb22c2710
+[0m14:14:41.875236 [debug] [Thread-1 (]: Began running node test.mkmall.unique_my_second_dbt_model_id.57a0f8c493
+[0m14:14:41.876234 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly model.mkmall.my_second_dbt_model, now test.mkmall.not_null_my_second_dbt_model_id.151b76d778)
+[0m14:14:41.877234 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.mkmall.unique_my_first_dbt_model_id.16e066b321, now test.mkmall.unique_my_second_dbt_model_id.57a0f8c493)
+[0m14:14:41.877234 [debug] [Thread-3 (]: Began compiling node test.mkmall.not_null_my_second_dbt_model_id.151b76d778
+[0m14:14:41.878254 [debug] [Thread-1 (]: Began compiling node test.mkmall.unique_my_second_dbt_model_id.57a0f8c493
+[0m14:14:41.883252 [debug] [Thread-3 (]: Writing injected SQL for node "test.mkmall.not_null_my_second_dbt_model_id.151b76d778"
+[0m14:14:41.889253 [debug] [Thread-1 (]: Writing injected SQL for node "test.mkmall.unique_my_second_dbt_model_id.57a0f8c493"
+[0m14:14:41.891248 [debug] [Thread-3 (]: Began executing node test.mkmall.not_null_my_second_dbt_model_id.151b76d778
+[0m14:14:41.891248 [debug] [Thread-1 (]: Began executing node test.mkmall.unique_my_second_dbt_model_id.57a0f8c493
+[0m14:14:41.892254 [debug] [Thread-3 (]: Finished running node test.mkmall.not_null_my_second_dbt_model_id.151b76d778
+[0m14:14:41.893249 [debug] [Thread-1 (]: Finished running node test.mkmall.unique_my_second_dbt_model_id.57a0f8c493
+[0m14:14:41.895251 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m14:14:41.895251 [debug] [MainThread]: Connection 'list_Analytics_dbt_Murali' was left open.
+[0m14:14:41.896251 [debug] [MainThread]: On list_Analytics_dbt_Murali: Close
+[0m14:14:42.543475 [debug] [MainThread]: Connection 'test.mkmall.unique_my_second_dbt_model_id.57a0f8c493' was properly closed.
+[0m14:14:42.543475 [debug] [MainThread]: Connection 'test.mkmall.not_null_my_second_dbt_model_id.151b76d778' was properly closed.
+[0m14:14:42.544476 [debug] [MainThread]: Connection 'test.mkmall.not_null_my_first_dbt_model_id.5fb22c2710' was properly closed.
+[0m14:14:42.546476 [debug] [MainThread]: Command end result
+[0m14:14:42.576932 [debug] [MainThread]: Wrote artifact WritableManifest to D:\Cloud\dbtcore\mkmall\target\manifest.json
+[0m14:14:42.579936 [debug] [MainThread]: Wrote artifact SemanticManifest to D:\Cloud\dbtcore\mkmall\target\semantic_manifest.json
+[0m14:14:42.588017 [debug] [MainThread]: Wrote artifact RunExecutionResult to D:\Cloud\dbtcore\mkmall\target\run_results.json
+[0m14:14:42.589048 [debug] [MainThread]: Command `dbt compile` succeeded at 14:14:42.589048 after 6.47 seconds
+[0m14:14:42.590047 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000255945B51F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000255AFCD5730>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025594C9F680>]}
+[0m14:14:42.590047 [debug] [MainThread]: Flushing usage events
+[0m14:14:43.705578 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:22:02.538925 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002764F2C9880>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002764D14A7B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002764DAD5DF0>]}
+
+
+============================== 14:22:02.549580 | 0938a387-aad4-48e3-8621-c04bc58cae2f ==============================
+[0m14:22:02.549580 [info ] [MainThread]: Running with dbt=1.10.13
+[0m14:22:02.549580 [debug] [MainThread]: running dbt with arguments {'write_json': 'True', 'invocation_command': 'dbt run', 'no_print': 'None', 'log_format': 'default', 'cache_selected_only': 'False', 'warn_error': 'None', 'indirect_selection': 'eager', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'log_path': 'D:\\Cloud\\dbtcore\\mkmall\\logs', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'version_check': 'True', 'use_experimental_parser': 'False', 'quiet': 'False', 'introspect': 'True', 'empty': 'False', 'log_cache_events': 'False', 'debug': 'False', 'profiles_dir': 'C:\\Users\\MKT\\.dbt', 'use_colors': 'True', 'printer_width': '80', 'target_path': 'None'}
+[0m14:22:03.281951 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m14:22:03.281951 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m14:22:03.297684 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m14:22:03.597537 [info ] [MainThread]: Initializing dbt-loom=0.9.0
+[0m14:22:03.598537 [info ] [MainThread]: dbt-loom: Config file `dbt_loom.config.yml` does not exist
+[0m14:22:03.599537 [info ] [MainThread]: dbt-loom: Patching ref protection methods to support dbt-loom dependencies.
+[0m14:22:03.599537 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '0938a387-aad4-48e3-8621-c04bc58cae2f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027667FB0B90>]}
+[0m14:22:03.677073 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '0938a387-aad4-48e3-8621-c04bc58cae2f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000276500C88F0>]}
+[0m14:22:03.679081 [info ] [MainThread]: Registered adapter: snowflake=1.10.3
+[0m14:22:04.075897 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m14:22:04.227407 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m14:22:04.227407 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m14:22:04.228409 [info ] [MainThread]: dbt-loom: Injecting nodes
+[0m14:22:04.278918 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '0938a387-aad4-48e3-8621-c04bc58cae2f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002766A86C0B0>]}
+[0m14:22:04.366967 [debug] [MainThread]: Wrote artifact WritableManifest to D:\Cloud\dbtcore\mkmall\target\manifest.json
+[0m14:22:04.370494 [debug] [MainThread]: Wrote artifact SemanticManifest to D:\Cloud\dbtcore\mkmall\target\semantic_manifest.json
+[0m14:22:04.390527 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '0938a387-aad4-48e3-8621-c04bc58cae2f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002766AC555E0>]}
+[0m14:22:04.390527 [info ] [MainThread]: Found 2 models, 4 data tests, 494 macros
+[0m14:22:04.391527 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '0938a387-aad4-48e3-8621-c04bc58cae2f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002766AC50200>]}
+[0m14:22:04.393529 [info ] [MainThread]: 
+[0m14:22:04.394527 [info ] [MainThread]: Concurrency: 3 threads (target='dev')
+[0m14:22:04.394527 [info ] [MainThread]: 
+[0m14:22:04.395521 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m14:22:04.401519 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_Analytics'
+[0m14:22:04.481912 [debug] [ThreadPool]: Using snowflake connection "list_Analytics"
+[0m14:22:04.481912 [debug] [ThreadPool]: On list_Analytics: show terse schemas in database Analytics
+    limit 10000
+/* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "mkmall", "target_name": "dev", "connection_name": "list_Analytics"} */
+[0m14:22:04.482912 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m14:22:06.341616 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 1.859 seconds
+[0m14:22:06.344617 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_Analytics, now create_Analytics_dbt_Murali)
+[0m14:22:06.346616 [debug] [ThreadPool]: Creating schema "database: "Analytics"
+schema: "dbt_Murali"
+"
+[0m14:22:06.352615 [debug] [ThreadPool]: Using snowflake connection "create_Analytics_dbt_Murali"
+[0m14:22:06.353623 [debug] [ThreadPool]: On create_Analytics_dbt_Murali: create schema if not exists Analytics.dbt_Murali
+/* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "mkmall", "target_name": "dev", "connection_name": "create_Analytics_dbt_Murali"} */
+[0m14:22:06.925768 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.572 seconds
+[0m14:22:06.928760 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_Analytics_dbt_Murali'
+[0m14:22:06.947768 [debug] [ThreadPool]: Using snowflake connection "list_Analytics_dbt_Murali"
+[0m14:22:06.948768 [debug] [ThreadPool]: On list_Analytics_dbt_Murali: show objects in Analytics.dbt_Murali
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "mkmall", "target_name": "dev", "connection_name": "list_Analytics_dbt_Murali"} */;
+[0m14:22:06.948768 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m14:22:08.503194 [debug] [ThreadPool]: SQL status: SUCCESS 0 in 1.554 seconds
+[0m14:22:08.505192 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '0938a387-aad4-48e3-8621-c04bc58cae2f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002766AA48560>]}
+[0m14:22:08.511217 [debug] [Thread-1 (]: Began running node model.mkmall.my_first_dbt_model
+[0m14:22:08.512205 [info ] [Thread-1 (]: 1 of 2 START sql table model dbt_Murali.my_first_dbt_model ..................... [RUN]
+[0m14:22:08.513205 [debug] [Thread-1 (]: Acquiring new snowflake connection 'model.mkmall.my_first_dbt_model'
+[0m14:22:08.514207 [debug] [Thread-1 (]: Began compiling node model.mkmall.my_first_dbt_model
+[0m14:22:08.523205 [debug] [Thread-1 (]: Writing injected SQL for node "model.mkmall.my_first_dbt_model"
+[0m14:22:08.524208 [debug] [Thread-1 (]: Began executing node model.mkmall.my_first_dbt_model
+[0m14:22:08.568477 [debug] [Thread-1 (]: Writing runtime sql for node "model.mkmall.my_first_dbt_model"
+[0m14:22:08.574523 [debug] [Thread-1 (]: Using snowflake connection "model.mkmall.my_first_dbt_model"
+[0m14:22:08.575513 [debug] [Thread-1 (]: On model.mkmall.my_first_dbt_model: create or replace transient table Analytics.dbt_Murali.my_first_dbt_model
+    
+    
+    
+    as (/*
+    Welcome to your first dbt model!
+    Did you know that you can also configure models directly within SQL files?
+    This will override configurations stated in dbt_project.yml
+
+    Try changing "table" to "view" below
+*/
+
+
+
+with source_data as (
+
+    select 1 as id
+    union all
+    select null as id
+
+)
+
+select *
+from source_data
+
+/*
+    Uncomment the line below to remove records with null `id` values
+*/
+
+-- where id is not null
+    )
+
+/* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "mkmall", "target_name": "dev", "node_id": "model.mkmall.my_first_dbt_model"} */;
+[0m14:22:08.575513 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m14:22:11.440961 [debug] [Thread-1 (]: SQL status: SUCCESS 1 in 2.865 seconds
+[0m14:22:11.471029 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '0938a387-aad4-48e3-8621-c04bc58cae2f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002764F6D1460>]}
+[0m14:22:11.471970 [info ] [Thread-1 (]: 1 of 2 OK created sql table model dbt_Murali.my_first_dbt_model ................ [[32mSUCCESS 1[0m in 2.96s]
+[0m14:22:11.472953 [debug] [Thread-1 (]: Finished running node model.mkmall.my_first_dbt_model
+[0m14:22:11.473969 [debug] [Thread-3 (]: Began running node model.mkmall.my_second_dbt_model
+[0m14:22:11.474951 [info ] [Thread-3 (]: 2 of 2 START sql view model dbt_Murali.my_second_dbt_model ..................... [RUN]
+[0m14:22:11.475777 [debug] [Thread-3 (]: Acquiring new snowflake connection 'model.mkmall.my_second_dbt_model'
+[0m14:22:11.476809 [debug] [Thread-3 (]: Began compiling node model.mkmall.my_second_dbt_model
+[0m14:22:11.480802 [debug] [Thread-3 (]: Writing injected SQL for node "model.mkmall.my_second_dbt_model"
+[0m14:22:11.481804 [debug] [Thread-3 (]: Began executing node model.mkmall.my_second_dbt_model
+[0m14:22:11.512801 [debug] [Thread-3 (]: Writing runtime sql for node "model.mkmall.my_second_dbt_model"
+[0m14:22:11.513793 [debug] [Thread-3 (]: Using snowflake connection "model.mkmall.my_second_dbt_model"
+[0m14:22:11.514810 [debug] [Thread-3 (]: On model.mkmall.my_second_dbt_model: create or replace   view Analytics.dbt_Murali.my_second_dbt_model
+  
+  
+  
+  
+  as (
+    -- Use the `ref` function to select from other models
+
+select *
+from Analytics.dbt_Murali.my_first_dbt_model
+where id = 1
+  )
+/* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "mkmall", "target_name": "dev", "node_id": "model.mkmall.my_second_dbt_model"} */;
+[0m14:22:11.514810 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m14:22:13.452913 [debug] [Thread-3 (]: SQL status: SUCCESS 1 in 1.938 seconds
+[0m14:22:13.456921 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '0938a387-aad4-48e3-8621-c04bc58cae2f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002766B119940>]}
+[0m14:22:13.457912 [info ] [Thread-3 (]: 2 of 2 OK created sql view model dbt_Murali.my_second_dbt_model ................ [[32mSUCCESS 1[0m in 1.98s]
+[0m14:22:13.458900 [debug] [Thread-3 (]: Finished running node model.mkmall.my_second_dbt_model
+[0m14:22:13.460902 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m14:22:13.461924 [debug] [MainThread]: Connection 'create_Analytics_dbt_Murali' was left open.
+[0m14:22:13.461924 [debug] [MainThread]: On create_Analytics_dbt_Murali: Close
+[0m14:22:14.086522 [debug] [MainThread]: Connection 'list_Analytics_dbt_Murali' was left open.
+[0m14:22:14.087522 [debug] [MainThread]: On list_Analytics_dbt_Murali: Close
+[0m14:22:14.942290 [debug] [MainThread]: Connection 'model.mkmall.my_first_dbt_model' was left open.
+[0m14:22:14.943301 [debug] [MainThread]: On model.mkmall.my_first_dbt_model: Close
+[0m14:22:15.559077 [debug] [MainThread]: Connection 'model.mkmall.my_second_dbt_model' was left open.
+[0m14:22:15.559077 [debug] [MainThread]: On model.mkmall.my_second_dbt_model: Close
+[0m14:22:16.183589 [info ] [MainThread]: 
+[0m14:22:16.185605 [info ] [MainThread]: Finished running 1 table model, 1 view model in 0 hours 0 minutes and 11.79 seconds (11.79s).
+[0m14:22:16.185605 [debug] [MainThread]: Command end result
+[0m14:22:16.215837 [debug] [MainThread]: Wrote artifact WritableManifest to D:\Cloud\dbtcore\mkmall\target\manifest.json
+[0m14:22:16.215837 [debug] [MainThread]: Wrote artifact SemanticManifest to D:\Cloud\dbtcore\mkmall\target\semantic_manifest.json
+[0m14:22:16.215837 [debug] [MainThread]: Wrote artifact RunExecutionResult to D:\Cloud\dbtcore\mkmall\target\run_results.json
+[0m14:22:16.215837 [info ] [MainThread]: 
+[0m14:22:16.215837 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m14:22:16.231083 [info ] [MainThread]: 
+[0m14:22:16.232100 [info ] [MainThread]: Done. PASS=2 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=2
+[0m14:22:16.234102 [debug] [MainThread]: Command `dbt run` succeeded at 14:22:16.233102 after 13.83 seconds
+[0m14:22:16.234102 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002764FEFE390>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000276504B06B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002764F6A3230>]}
+[0m14:22:16.235050 [debug] [MainThread]: Flushing usage events
+[0m14:22:17.329092 [debug] [MainThread]: An error was encountered while trying to flush usage events
